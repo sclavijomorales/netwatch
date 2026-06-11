@@ -1,0 +1,7 @@
+services:
+  netwatch:
+    build: .
+    container_name: netwatch
+    ports:
+      - "8080:80"
+    restart: unless-stopped
